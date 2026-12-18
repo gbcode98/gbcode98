@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img">
-<title>Formação: tecnólogo em Gestão da TI (Estácio), pós em Engenharia de Dados e experiência com dados na Radar Saúde</title>
+<title>Formação: tecnólogo em Gestão da TI (Estácio), pós em Engenharia de Dados e engenheiro de dados sênior na Radar Saúde</title>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.2s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" dur=".5s" begin="0.2s" fill="freeze"/>
 <rect x="0.5" y=".5" width="279" height="189" rx="12" fill="#11131b" stroke="#23273a"/>
@@ -33,7 +33,7 @@
 <text x="652" y="68" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" fill="#22d3ee" text-anchor="middle" >&lt;/&gt;</text>
 <text x="700" y="54" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#22d3ee" text-anchor="start" letter-spacing="2.5">EXPERIÊNCIA</text>
 <text x="700" y="78" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6e7ee" text-anchor="start" >Radar Saúde</text>
-<text x="624" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#7d8197" text-anchor="start" >dados de saúde</text>
+<text x="624" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#7d8197" text-anchor="start" >eng. de dados sênior</text>
 <text x="624" y="152" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#e6e7ee" text-anchor="start" >Bancos, prontuário eletrônico e</text><text x="624" y="171" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#e6e7ee" text-anchor="start" >monitoramento de qualidade</text>
 </g>
 </svg>

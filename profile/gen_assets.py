@@ -59,11 +59,11 @@ def header():
 
     # dicionário em Python: (chave, valor)
     code = [
-        ("trabalho", '"Dados · Radar Saúde"'),
+        ("cargo", '"Engenheiro de Dados Sênior"'),
+        ("empresa", '"Radar Saúde"'),
         ("formacao", '"Gestão da TI · Estácio"'),
         ("pos", '"Engenharia de Dados"'),
         ("foco", '["sql", "etl", "bi"]'),
-        ("projeto", '"data lake open source"'),
     ]
     rows = [None] + code + [None]
     lines = []
@@ -113,7 +113,7 @@ def header():
 </g>
 <rect x="62" y="170" width="0" height="4" rx="2" fill="{VIOLET}"><animate attributeName="width" from="0" to="120" dur=".9s" begin=".9s" fill="freeze"/></rect>
 <rect x="188" y="170" width="0" height="4" rx="2" fill="{CYAN}"><animate attributeName="width" from="0" to="36" dur=".6s" begin="1.3s" fill="freeze"/></rect>
-{text(62, 206, "ANÁLISE E ENGENHARIA DE DADOS   /   RADAR SAÚDE", 14, VIOLET, MONO, 600, "start", 'letter-spacing="2.5"')}
+{text(62, 206, "ENGENHEIRO DE DADOS SÊNIOR   /   RADAR SAÚDE", 14, VIOLET, MONO, 600, "start", 'letter-spacing="2.5"')}
 
 {text(64, 250, "›", 22, GREEN, MONO, 700)}
 {typer_txt}
@@ -130,7 +130,7 @@ def header():
   <rect x="756" y="{128 + last*25 - 13}" width="9" height="16" fill="{VIOLET}" class="cur" opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".1s" begin="2.2s" fill="freeze"/></rect>
 </g>
 """
-    save("header.svg", svg(W, H, body, "Gabriel Carlos — Análise e Engenharia de Dados na Radar Saúde"))
+    save("header.svg", svg(W, H, body, "Gabriel Carlos — Engenheiro de Dados Sênior na Radar Saúde"))
 
 
 # ----------------------------------------------------------------- titles
@@ -151,12 +151,12 @@ def title(slug, num, cmd, tag):
 def about():
     W, H = 880, 330
     para = [
-        "Trabalho com dados na Radar Saúde. Sou tecnólogo em Gestão da TI e",
-        "faço pós em Engenharia de Dados. Gosto de levar o dado de ponta a ponta:",
+        "Sou engenheiro de dados sênior na Radar Saúde, tecnólogo em Gestão da TI",
+        "e faço pós em Engenharia de Dados. Gosto de levar o dado de ponta a ponta:",
         "da ingestão e da modelagem no banco até o dashboard que ajuda a decidir.",
     ]
     rows = [
-        ("AGORA", "Dados na Radar Saúde: bancos relacionais, ETL e monitoramento", CYAN),
+        ("AGORA", "Engenheiro de Dados Sênior na Radar Saúde: bancos, ETL e monitoramento", CYAN),
         ("FORMAÇÃO", "Tecnólogo em Gestão da TI · Estácio", VIOLET),
         ("PÓS", "Engenharia de Dados: modelagem dimensional e Big Data", PINK),
         ("CONSTRUINDO", "Um data lake do zero, só com ferramentas open source", GREEN),
@@ -190,7 +190,7 @@ def formacao():
     cards = [
         ("TI", "GRADUAÇÃO", "Gestão da TI", "Estácio · tecnólogo", "Tecnólogo em Gestão da Tecnologia da Informação", GOLD),
         ("PÓS", "PÓS-GRADUAÇÃO", "Eng. de Dados", "modelagem · big data", "Modelagem dimensional, esquemas estrela e floco de neve", VIOLET),
-        ("</>", "EXPERIÊNCIA", "Radar Saúde", "dados de saúde", "Bancos, prontuário eletrônico e monitoramento de qualidade", CYAN),
+        ("</>", "EXPERIÊNCIA", "Radar Saúde", "eng. de dados sênior", "Bancos, prontuário eletrônico e monitoramento de qualidade", CYAN),
     ]
     cw, gap = 280, 20
     out = []
@@ -210,7 +210,7 @@ def formacao():
 {''.join(text(x+24, 152 + j*19, ln, 13.5, TEXT) for j, ln in enumerate(wrap(t3, 33)[:2]))}
 </g>""")
     save("formacao.svg", svg(W, H, "\n".join(out),
-                             "Formação: tecnólogo em Gestão da TI (Estácio), pós em Engenharia de Dados e experiência com dados na Radar Saúde"))
+                             "Formação: tecnólogo em Gestão da TI (Estácio), pós em Engenharia de Dados e engenheiro de dados sênior na Radar Saúde"))
 
 
 # ----------------------------------------------------------------- project cards

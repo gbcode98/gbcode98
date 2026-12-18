@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Gabriel Carlos — Análise e Engenharia de Dados na Radar Saúde" />
+<img src="profile/header.svg" width="100%" alt="Gabriel Carlos — Engenheiro de Dados Sênior na Radar Saúde" />
 
 <br/>
 
@@ -13,13 +13,13 @@
 ## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Trabalha com dados na Radar Saúde, é tecnólogo em Gestão da TI e faz pós em Engenharia de Dados. Leva o dado de ponta a ponta, da ingestão e modelagem no banco até o dashboard." />
+  <img src="profile/about-card.svg" width="880" alt="Engenheiro de dados sênior na Radar Saúde, tecnólogo em Gestão da TI e fazendo pós em Engenharia de Dados. Leva o dado de ponta a ponta, da ingestão e modelagem no banco até o dashboard." />
 </p>
 
 ## <img src="profile/title-edu.svg" width="880" alt="02 / Formação" />
 
 <p align="center">
-  <img src="profile/formacao.svg" width="880" alt="Tecnólogo em Gestão da TI pela Estácio, pós-graduação em Engenharia de Dados e experiência com dados de saúde na Radar Saúde" />
+  <img src="profile/formacao.svg" width="880" alt="Tecnólogo em Gestão da TI pela Estácio, pós-graduação em Engenharia de Dados e engenheiro de dados sênior na Radar Saúde" />
 </p>
 
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos em destaque" />
