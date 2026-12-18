@@ -13,13 +13,13 @@
 ## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Engenheiro de dados sênior na Radar Saúde, com mais de 5 anos de dados na área da saúde. Constrói pipelines de ETL, modela data warehouses e otimiza bancos PostgreSQL. Tecnólogo em Gestão da TI e cursando MBA em Engenharia de Dados na Estácio." />
+  <img src="profile/about-card.svg" width="880" alt="Engenheiro de dados sênior na Radar Saúde, com mais de 5 anos em dados de saúde pública. Mantém mais de 4.000 pipelines de ETL com dados de mais de 400 municípios e reduziu em até 90% o tempo de consultas no PostgreSQL. Tecnólogo em Gestão da TI e cursando MBA em Engenharia de Dados na Estácio." />
 </p>
 
 ## <img src="profile/title-exp.svg" width="880" alt="02 / Experiência" />
 
 <p align="center">
-  <img src="profile/experiencia.svg" width="880" alt="Trajetória: Engenheiro de Dados Sênior na Radar Saúde (2025 a atual), Pleno (2023 a 2025) e Júnior (2022 a 2023); Programador na Defensoria Pública de SC (2022); Estagiário e Cientista de Dados na Secretaria Municipal de Saúde de Florianópolis (2020 a 2021)" />
+  <img src="profile/experiencia.svg" width="880" alt="Trajetória: Engenheiro de Dados Sênior na Radar Saúde (2025 a atual), com mais de 4.000 pipelines de ETL e dados de mais de 400 municípios; Pleno (2023 a 2025) e Júnior (2022 a 2023); Programador na Defensoria Pública de SC (2022); Estagiário e Cientista de Dados na Secretaria Municipal de Saúde de Florianópolis (2020 a 2021), com dados da Celk e do e-SUS PEC" />
 </p>
 
 <p align="center">

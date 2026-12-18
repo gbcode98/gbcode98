@@ -9,10 +9,10 @@
     --print-to-pdf="%CD%\curriculo-gabriel-carlos.pdf" "file:///%CD:\=/%/curriculo/curriculo.html"
 -->
 <style>
-  @page { size: A4; margin: 14mm 16mm; }
+  @page { size: A4; margin: 12mm 15mm; }
   :root { --ink: #1c1d26; --muted: #5b5f73; --accent: #6d28d9; --rule: #e3e1ef; }
   * { box-sizing: border-box; }
-  body { margin: 0; color: var(--ink); font: 9.6pt/1.42 "Segoe UI", Inter, Roboto, Arial, sans-serif; }
+  body { margin: 0; color: var(--ink); font: 9.4pt/1.38 "Segoe UI", Inter, Roboto, Arial, sans-serif; }
   a { color: inherit; text-decoration: none; }
   header { border-bottom: 2px solid var(--accent); padding-bottom: 9pt; margin-bottom: 11pt; }
   h1 { font-size: 21pt; line-height: 1.1; margin: 0; letter-spacing: -.3pt; }
@@ -20,12 +20,12 @@
   .contact { color: var(--muted); font-size: 8.8pt; }
   .contact span + span::before { content: "·"; margin: 0 6pt; color: #b3b0c8; }
   h2 { font-size: 9pt; letter-spacing: .3pt; text-transform: uppercase; color: var(--accent);
-       margin: 13pt 0 6pt; padding-bottom: 3pt; border-bottom: 1px solid var(--rule); }
+       margin: 11pt 0 5pt; padding-bottom: 3pt; break-after: avoid; border-bottom: 1px solid var(--rule); }
   p { margin: 0; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
   .org { font-weight: 700; font-size: 10.4pt; }
   .when { color: var(--muted); font-size: 8.8pt; white-space: nowrap; }
-  .job { margin-bottom: 8pt; }
+  .job { margin-bottom: 6pt; }
   .role { margin: 4pt 0 0 10pt; padding-left: 9pt; border-left: 2px solid var(--rule); }
   .role.current { border-left-color: var(--accent); }
   .role .title { font-weight: 600; }
@@ -48,6 +48,9 @@
   <div class="headline">Engenheiro de Dados Sênior (Data Engineer) · Python · SQL · PostgreSQL · Airflow</div>
   <div class="contact">
     <span>Florianópolis, SC</span>
+    <span><a href="mailto:gabrielcarloscontas98@gmail.com">gabrielcarloscontas98@gmail.com</a></span>
+  </div>
+  <div class="contact">
     <span><a href="https://www.linkedin.com/in/gabriel-carlos-3312b21b9/">linkedin.com/in/gabriel-carlos-3312b21b9</a></span>
     <span><a href="https://github.com/gbcode98">github.com/gbcode98</a></span>
     <span><a href="https://gbcode98.github.io/">gbcode98.github.io</a></span>
@@ -55,10 +58,9 @@
 </header>
 
 <h2>Resumo</h2>
-<p>Engenheiro de Dados Sênior com mais de 5 anos de experiência com dados na área da saúde, da Secretaria
-Municipal de Saúde de Florianópolis à Radar Saúde, onde cresci de júnior a sênior. Construo e mantenho
-pipelines de ETL orquestrados com Airflow, modelo data warehouses e otimizo bancos PostgreSQL.
-Automatizo processos com Python e entrego dashboards em Power BI e Metabase.</p>
+<p>Engenheiro de Dados Sênior com mais de 5 anos em dados de saúde pública. Na Radar Saúde, onde cresci de
+júnior a sênior, mantenho mais de 4.000 pipelines de ETL com dados de mais de 400 municípios. Experiência com
+Airflow, data warehouse, otimização de PostgreSQL, automação em Python e dashboards em Power BI e Metabase.</p>
 
 <h2>Experiência</h2>
 
@@ -67,8 +69,10 @@ Automatizo processos com Python e entrego dashboards em Power BI e Metabase.</p>
   <div class="role current">
     <div class="row"><span class="title">Engenheiro de Dados Sênior</span><span class="when">2025 – atual</span></div>
     <ul>
-      <li>Desenvolvo e mantenho pipelines de ETL, orquestrados com Airflow e Cron.</li>
-      <li>Otimizo a performance de bancos PostgreSQL e a modelagem do data warehouse.</li>
+      <li>Desenvolvo e mantenho mais de 4.000 pipelines de ETL, orquestrados com Airflow e Cron, que processam
+        milhões de registros de saúde de mais de 400 municípios.</li>
+      <li>Otimizo consultas e bancos PostgreSQL, com redução de 80% a 90% no tempo de execução, e cuido da
+        modelagem do data warehouse.</li>
       <li>Automatizo processos com Python.</li>
       <li>Disponibilizo indicadores em dashboards de Power BI.</li>
     </ul>
@@ -86,19 +90,29 @@ Automatizo processos com Python e entrego dashboards em Power BI e Metabase.</p>
 
 <div class="job">
   <div class="row"><span class="org">Defensoria Pública de Santa Catarina</span><span class="when">2022</span></div>
-  <div class="role"><span class="title">Programador</span></div>
+  <div class="role">
+    <span class="title">Programador</span>
+    <ul>
+      <li>Manutenção da plataforma de uso exclusivo dos advogados da Defensoria.</li>
+      <li>Extração de dados da plataforma.</li>
+    </ul>
+  </div>
 </div>
 
 <div class="job">
   <div class="row"><span class="org">Secretaria Municipal de Saúde de Florianópolis</span><span class="when">2020 – 2021</span></div>
-  <div class="role"><span class="title">Estagiário · Cientista de Dados</span></div>
+  <div class="role">
+    <span class="title">Estagiário · Cientista de Dados</span>
+    <ul>
+      <li>Extração, tratamento e dashboards com dados do prontuário eletrônico da Celk e do e-SUS PEC.</li>
+    </ul>
+  </div>
 </div>
 
 <h2>Projetos</h2>
 <div class="proj">
   <div class="row"><span class="name">Data Lake open source</span><span class="proj link">github.com/gbcode98/datalake-dukedb</span></div>
-  <p>Data lake do zero e sem custo de licença: arquitetura medalhão (bronze, silver e gold) no MinIO,
-  consultas com DuckDB e dashboard de vendas em Streamlit.</p>
+  <p>Arquitetura medalhão (bronze, silver e gold) no MinIO, consultas com DuckDB e dashboard em Streamlit.</p>
 </div>
 <div class="proj">
   <div class="row"><span class="name">Dashboard Gatito Petshop</span><span class="proj link">github.com/gbcode98/Gatito-PowerBI</span></div>
@@ -112,6 +126,7 @@ Automatizo processos com Python e entrego dashboards em Power BI e Metabase.</p>
   <dt>Engenharia de dados</dt><dd>ETL, Data Warehouse, modelagem dimensional, Data Lake, Airflow, Cron, Pandas</dd>
   <dt>BI e visualização</dt><dd>Power BI, Metabase, Grafana</dd>
   <dt>Infra e ferramentas</dt><dd>Docker, Linux, Git, GitHub Actions, Rundeck</dd>
+  <dt>Dados de saúde</dt><dd>e-SUS PEC, prontuário eletrônico (Celk)</dd>
 </dl>
 
 <h2>Formação</h2>

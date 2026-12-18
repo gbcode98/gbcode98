@@ -63,7 +63,7 @@ def header():
         ("empresa", '"Radar Saúde"'),
         ("local", '"Florianópolis, SC"'),
         ("experiencia", '"5+ anos em dados de saúde"'),
-        ("foco", '["etl", "dw", "postgres"]'),
+        ("pipelines", '"4.000+ · 400+ municípios"'),
     ]
     rows = [None] + code + [None]
     lines = []
@@ -151,9 +151,9 @@ def title(slug, num, cmd, tag):
 def about():
     W, H = 880, 330
     para = [
-        "Sou engenheiro de dados sênior na Radar Saúde, com mais de 5 anos de dados",
-        "na área da saúde. Construo pipelines de ETL, modelo data warehouses e",
-        "otimizo bancos PostgreSQL, levando o dado da ingestão até o dashboard.",
+        "Sou engenheiro de dados sênior na Radar Saúde, com mais de 5 anos em dados",
+        "de saúde pública. Mantenho mais de 4.000 pipelines de ETL com dados de mais",
+        "de 400 municípios e já reduzi em até 90% o tempo de consultas no PostgreSQL.",
     ]
     rows = [
         ("AGORA", "Engenheiro de Dados Sênior na Radar Saúde · Florianópolis, SC", CYAN),
@@ -224,13 +224,15 @@ def formacao():
 EXPERIENCIA = [
     # (período, cargo, organização, descrição, chips, cor, atual)
     ("2025 — atual", "Engenheiro de Dados Sênior", "RADAR SAÚDE",
-     "Pipelines de ETL, otimização de bancos PostgreSQL e automações em Python.",
+     "Mais de 4.000 pipelines de ETL com dados de mais de 400 municípios.",
      ["Airflow", "Cron", "PostgreSQL", "Python", "Power BI"], VIOLET, True),
     ("2023 — 2025", "Engenheiro de Dados Pleno", "RADAR SAÚDE",
      "ETL, dashboards, automações e suporte.", [], VIOLET, False),
     ("2022 — 2023", "Engenheiro de Dados Júnior", "RADAR SAÚDE", "", [], VIOLET, False),
-    ("2022", "Programador", "DEFENSORIA PÚBLICA DE SC", "", [], CYAN, False),
-    ("2020 — 2021", "Estagiário · Cientista de Dados", "SECRETARIA MUNICIPAL DE SAÚDE DE FLORIANÓPOLIS", "", [], GREEN, False),
+    ("2022", "Programador", "DEFENSORIA PÚBLICA DE SC",
+     "Manutenção da plataforma dos advogados e extração de dados.", [], CYAN, False),
+    ("2020 — 2021", "Estagiário · Cientista de Dados", "SECRETARIA MUNICIPAL DE SAÚDE DE FLORIANÓPOLIS",
+     "Extração, tratamento e dashboards com dados da Celk e do e-SUS PEC.", [], GREEN, False),
 ]
 
 
