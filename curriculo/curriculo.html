@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Gabriel Carlos da Rosa Machado — Currículo</title>
+<!--
+  Fonte do currículo. Para gerar o PDF (Windows, na raiz do repositório):
+  "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless=new --no-pdf-header-footer ^
+    --print-to-pdf="%CD%\curriculo-gabriel-carlos.pdf" "file:///%CD:\=/%/curriculo/curriculo.html"
+-->
+<style>
+  @page { size: A4; margin: 14mm 16mm; }
+  :root { --ink: #1c1d26; --muted: #5b5f73; --accent: #6d28d9; --rule: #e3e1ef; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); font: 9.6pt/1.42 "Segoe UI", Inter, Roboto, Arial, sans-serif; }
+  a { color: inherit; text-decoration: none; }
+  header { border-bottom: 2px solid var(--accent); padding-bottom: 9pt; margin-bottom: 11pt; }
+  h1 { font-size: 21pt; line-height: 1.1; margin: 0; letter-spacing: -.3pt; }
+  .headline { font-size: 11pt; font-weight: 600; color: var(--accent); margin: 3pt 0 5pt; }
+  .contact { color: var(--muted); font-size: 8.8pt; }
+  .contact span + span::before { content: "·"; margin: 0 6pt; color: #b3b0c8; }
+  h2 { font-size: 9pt; letter-spacing: .3pt; text-transform: uppercase; color: var(--accent);
+       margin: 13pt 0 6pt; padding-bottom: 3pt; border-bottom: 1px solid var(--rule); }
+  p { margin: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+  .org { font-weight: 700; font-size: 10.4pt; }
+  .when { color: var(--muted); font-size: 8.8pt; white-space: nowrap; }
+  .job { margin-bottom: 8pt; }
+  .role { margin: 4pt 0 0 10pt; padding-left: 9pt; border-left: 2px solid var(--rule); }
+  .role.current { border-left-color: var(--accent); }
+  .role .title { font-weight: 600; }
+  ul { margin: 2pt 0 0; padding-left: 13pt; }
+  li { margin: 1pt 0; }
+  li::marker { color: var(--accent); }
+  .skills { display: grid; grid-template-columns: 118pt 1fr; row-gap: 3pt; }
+  .skills dt { font-weight: 600; }
+  .skills dd { margin: 0; }
+  .proj { margin-bottom: 5pt; }
+  .proj .name { font-weight: 600; }
+  .proj .link { color: var(--muted); font-size: 8.6pt; }
+  .note { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Gabriel Carlos da Rosa Machado</h1>
+  <div class="headline">Engenheiro de Dados Sênior (Data Engineer) · Python · SQL · PostgreSQL · Airflow</div>
+  <div class="contact">
+    <span>Florianópolis, SC</span>
+    <span><a href="https://www.linkedin.com/in/gabriel-carlos-3312b21b9/">linkedin.com/in/gabriel-carlos-3312b21b9</a></span>
+    <span><a href="https://github.com/gbcode98">github.com/gbcode98</a></span>
+    <span><a href="https://gbcode98.github.io/">gbcode98.github.io</a></span>
+  </div>
+</header>
+
+<h2>Resumo</h2>
+<p>Engenheiro de Dados Sênior com mais de 5 anos de experiência com dados na área da saúde, da Secretaria
+Municipal de Saúde de Florianópolis à Radar Saúde, onde cresci de júnior a sênior. Construo e mantenho
+pipelines de ETL orquestrados com Airflow, modelo data warehouses e otimizo bancos PostgreSQL.
+Automatizo processos com Python e entrego dashboards em Power BI e Metabase.</p>
+
+<h2>Experiência</h2>
+
+<div class="job">
+  <div class="row"><span class="org">Radar Saúde</span><span class="when">2022 – atual</span></div>
+  <div class="role current">
+    <div class="row"><span class="title">Engenheiro de Dados Sênior</span><span class="when">2025 – atual</span></div>
+    <ul>
+      <li>Desenvolvo e mantenho pipelines de ETL, orquestrados com Airflow e Cron.</li>
+      <li>Otimizo a performance de bancos PostgreSQL e a modelagem do data warehouse.</li>
+      <li>Automatizo processos com Python.</li>
+      <li>Disponibilizo indicadores em dashboards de Power BI.</li>
+    </ul>
+  </div>
+  <div class="role">
+    <div class="row"><span class="title">Engenheiro de Dados Pleno</span><span class="when">2023 – 2025</span></div>
+    <ul>
+      <li>Desenvolvi rotinas de ETL, dashboards e automações, além de atuar no suporte.</li>
+    </ul>
+  </div>
+  <div class="role">
+    <div class="row"><span class="title">Engenheiro de Dados Júnior</span><span class="when">2022 – 2023</span></div>
+  </div>
+</div>
+
+<div class="job">
+  <div class="row"><span class="org">Defensoria Pública de Santa Catarina</span><span class="when">2022</span></div>
+  <div class="role"><span class="title">Programador</span></div>
+</div>
+
+<div class="job">
+  <div class="row"><span class="org">Secretaria Municipal de Saúde de Florianópolis</span><span class="when">2020 – 2021</span></div>
+  <div class="role"><span class="title">Estagiário · Cientista de Dados</span></div>
+</div>
+
+<h2>Projetos</h2>
+<div class="proj">
+  <div class="row"><span class="name">Data Lake open source</span><span class="proj link">github.com/gbcode98/datalake-dukedb</span></div>
+  <p>Data lake do zero e sem custo de licença: arquitetura medalhão (bronze, silver e gold) no MinIO,
+  consultas com DuckDB e dashboard de vendas em Streamlit.</p>
+</div>
+<div class="proj">
+  <div class="row"><span class="name">Dashboard Gatito Petshop</span><span class="proj link">github.com/gbcode98/Gatito-PowerBI</span></div>
+  <p>Dashboard em Power BI com faturamento por ano e por marca, controle de estoque e perfil de clientes.</p>
+</div>
+
+<h2>Competências</h2>
+<dl class="skills">
+  <dt>Linguagens</dt><dd>Python, SQL, PL/pgSQL, R</dd>
+  <dt>Bancos de dados</dt><dd>PostgreSQL (modelagem e otimização), MySQL, Oracle, MongoDB, DuckDB</dd>
+  <dt>Engenharia de dados</dt><dd>ETL, Data Warehouse, modelagem dimensional, Data Lake, Airflow, Cron, Pandas</dd>
+  <dt>BI e visualização</dt><dd>Power BI, Metabase, Grafana</dd>
+  <dt>Infra e ferramentas</dt><dd>Docker, Linux, Git, GitHub Actions, Rundeck</dd>
+</dl>
+
+<h2>Formação</h2>
+<div class="row"><span><b>MBA em Engenharia de Dados</b> — Estácio</span><span class="when">em andamento</span></div>
+<div class="row" style="margin-top:3pt"><span><b>Tecnólogo em Gestão da Tecnologia da Informação</b> — Estácio</span><span class="when">concluído</span></div>
+
+</body>
+</html>

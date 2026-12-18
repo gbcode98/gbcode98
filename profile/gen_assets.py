@@ -19,9 +19,9 @@ def save(name, content):
 def header():
     W, H = 1200, 360
     phrases = [
+        "orquestrando pipelines de ETL com Airflow",
         "modelando data warehouses no PostgreSQL",
         "montando um data lake 100% open source",
-        "escrevendo pipelines de ETL em Python e R",
         "transformando dados em dashboards",
     ]
     # cada frase: digita (1.2s), fica, apaga — ciclo total
@@ -61,9 +61,9 @@ def header():
     code = [
         ("cargo", '"Engenheiro de Dados Sênior"'),
         ("empresa", '"Radar Saúde"'),
-        ("formacao", '"Gestão da TI · Estácio"'),
-        ("pos", '"Engenharia de Dados"'),
-        ("foco", '["sql", "etl", "bi"]'),
+        ("local", '"Florianópolis, SC"'),
+        ("experiencia", '"5+ anos em dados de saúde"'),
+        ("foco", '["etl", "dw", "postgres"]'),
     ]
     rows = [None] + code + [None]
     lines = []
@@ -106,7 +106,7 @@ def header():
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="none" stroke="{BORDER}"/>
 
 <circle cx="66" cy="52" r="4.5" fill="{GREEN}"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
-{text(80, 57, "~/gbcode98  ·  online  ·  engenharia de dados", 12.5, MUTED, MONO, 400, "start", 'letter-spacing="1.5"')}
+{text(80, 57, "~/gbcode98  ·  online  ·  Florianópolis, SC", 12.5, MUTED, MONO, 400, "start", 'letter-spacing="1.5"')}
 
 <g clip-path="url(#rv)">
 {text(58, 150, "Gabriel Carlos", 80, "url(#name)", SANS, 800, "start", 'letter-spacing="-2"')}
@@ -118,7 +118,7 @@ def header():
 {text(64, 250, "›", 22, GREEN, MONO, 700)}
 {typer_txt}
 <g transform="translate(64 290)">
-  {text(0, 0, "SQL · PYTHON · ETL · DATA LAKE · BI", 12, MUTED, MONO, 400, "start", 'letter-spacing="2.5"')}
+  {text(0, 0, "ETL · AIRFLOW · POSTGRESQL · PYTHON · BI", 12, MUTED, MONO, 400, "start", 'letter-spacing="2.5"')}
 </g>
 
 <g>
@@ -151,16 +151,16 @@ def title(slug, num, cmd, tag):
 def about():
     W, H = 880, 330
     para = [
-        "Sou engenheiro de dados sênior na Radar Saúde, tecnólogo em Gestão da TI",
-        "e faço pós em Engenharia de Dados. Gosto de levar o dado de ponta a ponta:",
-        "da ingestão e da modelagem no banco até o dashboard que ajuda a decidir.",
+        "Sou engenheiro de dados sênior na Radar Saúde, com mais de 5 anos de dados",
+        "na área da saúde. Construo pipelines de ETL, modelo data warehouses e",
+        "otimizo bancos PostgreSQL, levando o dado da ingestão até o dashboard.",
     ]
     rows = [
-        ("AGORA", "Engenheiro de Dados Sênior na Radar Saúde: bancos, ETL e monitoramento", CYAN),
+        ("AGORA", "Engenheiro de Dados Sênior na Radar Saúde · Florianópolis, SC", CYAN),
         ("FORMAÇÃO", "Tecnólogo em Gestão da TI · Estácio", VIOLET),
-        ("PÓS", "Engenharia de Dados: modelagem dimensional e Big Data", PINK),
+        ("MBA", "Engenharia de Dados · Estácio (em andamento)", PINK),
         ("CONSTRUINDO", "Um data lake do zero, só com ferramentas open source", GREEN),
-        ("FERRAMENTAS", "Python, SQL, Power BI, Metabase, Rundeck e Grafana", ORANGE),
+        ("FERRAMENTAS", "Python, SQL, Airflow, Power BI, Metabase e Grafana", ORANGE),
     ]
     out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>',
            corners(W, H)]
@@ -188,15 +188,19 @@ def about():
 def formacao():
     W, H = 880, 190
     cards = [
-        ("TI", "GRADUAÇÃO", "Gestão da TI", "Estácio · tecnólogo", "Tecnólogo em Gestão da Tecnologia da Informação", GOLD),
-        ("PÓS", "PÓS-GRADUAÇÃO", "Eng. de Dados", "modelagem · big data", "Modelagem dimensional, esquemas estrela e floco de neve", VIOLET),
-        ("</>", "EXPERIÊNCIA", "Radar Saúde", "eng. de dados sênior", "Bancos, prontuário eletrônico e monitoramento de qualidade", CYAN),
+        ("TI", "GRADUAÇÃO", "Gestão da TI", "Estácio · tecnólogo",
+         "Tecnólogo em Gestão da Tecnologia da Informação", GOLD, "CONCLUÍDO"),
+        ("MBA", "PÓS-GRADUAÇÃO", "Engenharia de Dados", "Estácio · MBA",
+         "Modelagem dimensional, esquemas estrela e floco de neve e princípios de Big Data", VIOLET, "EM ANDAMENTO"),
     ]
-    cw, gap = 280, 20
+    cw, gap = 430, 20
     out = []
-    for i, (big, small, t1, t2, t3, c) in enumerate(cards):
+    for i, (big, small, t1, t2, t3, c, status) in enumerate(cards):
         x = i * (cw + gap)
         d = 0.2 + i * 0.2
+        st = GREEN if status == "CONCLUÍDO" else ORANGE
+        stw = len(status) * 7.2 + 26
+        sx = x + cw - 24 - stw
         out.append(f"""<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="{d:.1f}s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" dur=".5s" begin="{d:.1f}s" fill="freeze"/>
 <rect x="{x+.5}" y=".5" width="{cw-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>
@@ -205,12 +209,78 @@ def formacao():
 <circle cx="{x+52}" cy="62" r="36" fill="none" stroke="{c}" stroke-opacity=".25" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 {x+52} 62" to="360 {x+52} 62" dur="14s" repeatCount="indefinite"/></circle>
 {text(x+52, 71 if len(big) < 3 else 68, big, 24 if len(big) < 3 else 17, c, SANS, 800, "middle")}
 {text(x+100, 54, small, 11, c, MONO, 700, "start", 'letter-spacing="2.5"')}
-{text(x+100, 78, t1, 17 if len(t1) < 16 else 15, TEXT, SANS, 700)}
+{text(x+100, 78, t1, 17, TEXT, SANS, 700)}
+<rect x="{sx}" y="20" width="{stw}" height="22" rx="11" fill="{st}" fill-opacity=".12" stroke="{st}" stroke-opacity=".5"/>
+<circle cx="{sx+12}" cy="31" r="3.5" fill="{st}"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+{text(sx+stw/2+6, 35, status, 10.5, st, MONO, 700, "middle", 'letter-spacing="1"')}
 {text(x+24, 124, t2, 12.5, MUTED, MONO)}
-{''.join(text(x+24, 152 + j*19, ln, 13.5, TEXT) for j, ln in enumerate(wrap(t3, 33)[:2]))}
+{''.join(text(x+24, 152 + j*19, ln, 13.5, TEXT) for j, ln in enumerate(wrap(t3, 54)[:2]))}
 </g>""")
     save("formacao.svg", svg(W, H, "\n".join(out),
-                             "Formação: tecnólogo em Gestão da TI (Estácio), pós em Engenharia de Dados e engenheiro de dados sênior na Radar Saúde"))
+                             "Formação: tecnólogo em Gestão da TI pela Estácio (concluído) e MBA em Engenharia de Dados pela Estácio (em andamento)"))
+
+
+# ----------------------------------------------------------------- experiência
+EXPERIENCIA = [
+    # (período, cargo, organização, descrição, chips, cor, atual)
+    ("2025 — atual", "Engenheiro de Dados Sênior", "RADAR SAÚDE",
+     "Pipelines de ETL, otimização de bancos PostgreSQL e automações em Python.",
+     ["Airflow", "Cron", "PostgreSQL", "Python", "Power BI"], VIOLET, True),
+    ("2023 — 2025", "Engenheiro de Dados Pleno", "RADAR SAÚDE",
+     "ETL, dashboards, automações e suporte.", [], VIOLET, False),
+    ("2022 — 2023", "Engenheiro de Dados Júnior", "RADAR SAÚDE", "", [], VIOLET, False),
+    ("2022", "Programador", "DEFENSORIA PÚBLICA DE SC", "", [], CYAN, False),
+    ("2020 — 2021", "Estagiário · Cientista de Dados", "SECRETARIA MUNICIPAL DE SAÚDE DE FLORIANÓPOLIS", "", [], GREEN, False),
+]
+
+
+def experiencia():
+    """Linha do tempo no estilo `git log --graph`: período à esquerda, nó no trilho, cargo à direita."""
+    W = 880
+    gx, cx0 = 196, 224          # trilho e início do conteúdo
+    y, items = 92, []
+    for per, role, org, desc, stack, c, now in EXPERIENCIA:
+        top = y
+        y_org, y_role = y, y + 24
+        y = y_role
+        y_desc = y + 24 if desc else None
+        y = y_desc if desc else y
+        y_chips = y + 14 if stack else None
+        y = y_chips + 24 if stack else y
+        items.append((per, role, org, desc, stack, c, now, top, y_org, y_role, y_desc, y_chips))
+        y += 34
+    H = y - 34 + 30
+    out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>',
+           text(24, 38, "TRAJETÓRIA", 11.5, VIOLET, MONO, 700, "start", 'letter-spacing="2"'),
+           f'<text x="{W-24}" y="38" text-anchor="end" font-family="{MONO}" font-size="12.5">'
+           f'<tspan fill="{TEXT}" font-weight="700">5+ anos</tspan><tspan fill="{MUTED}"> com dados na área da saúde</tspan></text>',
+           f'<line x1="{gx}" y1="{items[0][8]-6}" x2="{gx}" y2="{items[-1][9]}" stroke="{BORDER}" stroke-width="2"/>']
+    # trecho da Radar Saúde destacado no trilho
+    radar = [it for it in items if it[2] == "RADAR SAÚDE"]
+    out.append(f'<line x1="{gx}" y1="{radar[0][8]-6}" x2="{gx}" y2="{radar[-1][8]-6}" stroke="{VIOLET}" stroke-opacity=".55" stroke-width="2"/>')
+    for i, (per, role, org, desc, stack, c, now, top, y_org, y_role, y_desc, y_chips) in enumerate(items):
+        d = 0.2 + i * 0.15
+        node = (f'<circle cx="{gx}" cy="{y_org-5}" r="10" fill="{c}" fill-opacity=".18">'
+                f'<animate attributeName="r" values="7;12;7" dur="2s" repeatCount="indefinite"/></circle>' if now else "")
+        node += f'<circle cx="{gx}" cy="{y_org-5}" r="6" fill="{PANEL}" stroke="{c}" stroke-width="2.5"/>'
+        if now:
+            node += f'<circle cx="{gx}" cy="{y_org-5}" r="2.5" fill="{c}"/>'
+        g = [node,
+             text(gx - 24, y_org, per, 12.5, TEXT if now else MUTED, MONO, 700 if now else 400, "end"),
+             text(cx0, y_org, org, 11, c, MONO, 700, "start", 'letter-spacing="2"'),
+             text(cx0, y_role, role, 17, TEXT, SANS, 700)]
+        if now:
+            bx = cx0 + len(org) * 8.6 + 14
+            g.append(f'<rect x="{bx:.0f}" y="{y_org-14}" width="62" height="20" rx="10" fill="{GREEN}" fill-opacity=".12" stroke="{GREEN}" stroke-opacity=".5"/>'
+                     + text(bx + 31, y_org, "ATUAL", 10.5, GREEN, MONO, 700, "middle", 'letter-spacing="1"'))
+        if desc:
+            g.append(text(cx0, y_desc, desc, 14.5, "#b9bccb"))
+        if stack:
+            g.append(chips(cx0, y_chips, stack, c, 7, 11))
+        out.append(f'<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".4s" begin="{d:.2f}s" fill="freeze"/>'
+                   + "".join(g) + "</g>")
+    alt = "Trajetória: " + "; ".join(f"{r} na {o.title()} ({p.replace(' — ', ' a ')})" for p, r, o, *_ in EXPERIENCIA)
+    save("experiencia.svg", svg(W, H, "\n".join(out), alt))
 
 
 # ----------------------------------------------------------------- project cards
@@ -264,8 +334,8 @@ PUBLIC = [
     ("etl-r", "ETL · DESAFIO TÉCNICO", "ETL com R",
      "Pipeline que junta vendas em CSV com produtos de um SQLite, calcula o faturamento, grava em Parquet e gera gráficos por categoria e por mês.",
      ["R", "SQLite", "Parquet"], GREEN, "PÚBLICO", None),
-    ("pos", "ESTUDOS · MODELAGEM", "Pós em Eng. de Dados",
-     "Anotações e exemplos da pós-graduação: modelagem dimensional, esquemas estrela e floco de neve, 5W3H e princípios de Big Data.",
+    ("pos", "ESTUDOS · MODELAGEM", "MBA em Eng. de Dados",
+     "Anotações e exemplos do MBA: modelagem dimensional, esquemas estrela e floco de neve, 5W3H e princípios de Big Data.",
      ["Modelagem dimensional", "Big Data"], ORANGE, "PÚBLICO", None),
 ]
 SMALL = [
@@ -280,9 +350,9 @@ SMALL = [
 STACK = [
     ("LINGUAGENS", ["Python", "SQL", "PL/pgSQL", "R"], VIOLET),
     ("BANCOS DE DADOS", ["PostgreSQL", "MySQL", "Oracle", "MongoDB", "SQLite", "DuckDB"], CYAN),
-    ("ENGENHARIA DE DADOS", ["ETL", "Data Lake", "Data Warehouse", "Modelagem dimensional", "MinIO", "Parquet", "Pandas"], GREEN),
+    ("ENGENHARIA DE DADOS", ["ETL", "Airflow", "Data Warehouse", "Modelagem dimensional", "Data Lake", "MinIO", "Pandas"], GREEN),
     ("BI E VISUALIZAÇÃO", ["Power BI", "Metabase", "Grafana", "Streamlit", "Plotly", "Excel"], PINK),
-    ("FERRAMENTAS", ["Git", "GitHub Actions", "Docker", "Linux", "Rundeck", "Azure", "PyTorch"], ORANGE),
+    ("FERRAMENTAS", ["Git", "GitHub Actions", "Docker", "Linux", "Cron", "Rundeck", "Azure", "PyTorch"], ORANGE),
 ]
 
 
@@ -337,14 +407,16 @@ if __name__ == "__main__":
     header()
     for slug, num, cmd, tag in [
         ("about", "01", "whoami", "SOBRE"),
-        ("edu", "02", "cat formacao.log", "FORMAÇÃO"),
-        ("projects", "03", "ls projetos/ --destaque", "PROJETOS"),
-        ("stack", "04", "cat stack.json", "TECNOLOGIAS"),
-        ("stats", "05", "git log --stat --all", "ATIVIDADE"),
-        ("contact", "06", "./contato.sh", "CONTATO"),
+        ("exp", "02", "git log --graph carreira", "EXPERIÊNCIA"),
+        ("edu", "03", "cat formacao.log", "FORMAÇÃO"),
+        ("projects", "04", "ls projetos/ --destaque", "PROJETOS"),
+        ("stack", "05", "cat stack.json", "TECNOLOGIAS"),
+        ("stats", "06", "git log --stat --all", "ATIVIDADE"),
+        ("contact", "07", "./contato.sh", "CONTATO"),
     ]:
         title(slug, num, cmd, tag)
     about()
+    experiencia()
     formacao()
     for p in PUBLIC:
         project(*p)
