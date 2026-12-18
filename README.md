@@ -36,23 +36,8 @@
 ## <img src="profile/title-stack.svg" width="880" alt="04 / Tecnologias" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,r,postgres,mysql,mongodb,sqlite,pytorch,docker,git,github,githubactions,linux,azure,grafana,vscode,obsidian&theme=dark&perline=8" alt="Python, R, PostgreSQL, MySQL, MongoDB, SQLite, PyTorch, Docker, Git, GitHub, GitHub Actions, Linux, Azure, Grafana, VS Code e Obsidian" />
+  <img src="profile/stack.svg" width="880" alt="Linguagens: Python, SQL, PL/pgSQL e R. Bancos de dados: PostgreSQL, MySQL, Oracle, MongoDB, SQLite e DuckDB. Engenharia de dados: ETL, Data Lake, Data Warehouse, modelagem dimensional, MinIO, Parquet e Pandas. BI e visualização: Power BI, Metabase, Grafana, Streamlit, Plotly e Excel. Ferramentas: Git, GitHub Actions, Docker, Linux, Rundeck, Azure e PyTorch." />
 </p>
-
-◆ **LINGUAGENS**<br>
-<kbd>Python</kbd> <kbd>SQL</kbd> <kbd>PL/pgSQL</kbd> <kbd>R</kbd>
-
-◆ **BANCOS DE DADOS**<br>
-<kbd>PostgreSQL</kbd> <kbd>MySQL</kbd> <kbd>Oracle</kbd> <kbd>MongoDB</kbd> <kbd>SQLite</kbd> <kbd>DuckDB</kbd>
-
-◆ **ENGENHARIA DE DADOS**<br>
-<kbd>ETL</kbd> <kbd>Data Lake</kbd> <kbd>Data Warehouse</kbd> <kbd>Modelagem dimensional</kbd> <kbd>MinIO</kbd> <kbd>Parquet</kbd> <kbd>Pandas</kbd>
-
-◆ **BI E VISUALIZAÇÃO**<br>
-<kbd>Power BI</kbd> <kbd>Metabase</kbd> <kbd>Grafana</kbd> <kbd>Streamlit</kbd> <kbd>Plotly</kbd> <kbd>Excel</kbd>
-
-◆ **FERRAMENTAS**<br>
-<kbd>Git</kbd> <kbd>GitHub Actions</kbd> <kbd>Docker</kbd> <kbd>Linux</kbd> <kbd>Rundeck</kbd> <kbd>Azure</kbd> <kbd>PyTorch</kbd>
 
 ## <img src="profile/title-stats.svg" width="880" alt="05 / Atividade" />
 

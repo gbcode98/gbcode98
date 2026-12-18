@@ -5,7 +5,7 @@ Uso: python profile/gen_assets.py   (gera tudo dentro de profile/)
 from pathlib import Path
 
 from theme import (BG, BORDER, CYAN, GOLD, GREEN, MONO, MUTED, ORANGE, PANEL, PANEL2, PINK, SANS,
-                   SILVER, TEXT, VIOLET, VIOLET2, chips, corners, esc, svg, text)
+                   SILVER, TEXT, VIOLET, VIOLET2, chip, chips, corners, esc, svg, text)
 
 OUT = Path(__file__).parent
 PROMPT = "gabriel@github"
@@ -276,6 +276,49 @@ SMALL = [
 ]
 
 
+# ----------------------------------------------------------------- stack
+STACK = [
+    ("LINGUAGENS", ["Python", "SQL", "PL/pgSQL", "R"], VIOLET),
+    ("BANCOS DE DADOS", ["PostgreSQL", "MySQL", "Oracle", "MongoDB", "SQLite", "DuckDB"], CYAN),
+    ("ENGENHARIA DE DADOS", ["ETL", "Data Lake", "Data Warehouse", "Modelagem dimensional", "MinIO", "Parquet", "Pandas"], GREEN),
+    ("BI E VISUALIZAÇÃO", ["Power BI", "Metabase", "Grafana", "Streamlit", "Plotly", "Excel"], PINK),
+    ("FERRAMENTAS", ["Git", "GitHub Actions", "Docker", "Linux", "Rundeck", "Azure", "PyTorch"], ORANGE),
+]
+
+
+def stack():
+    W = 880
+    x0, x_max, gap, row_gap = 64, W - 40, 8, 32
+    rows, y = [], 48
+    for label, items, color in STACK:
+        y_label = y
+        x, cy, parts = x0, y + 14, []
+        for it in items:
+            b, w = chip(0, 0, it, color, 12)
+            if x + w > x_max:  # quebra a linha de chips se não couber
+                x, cy = x0, cy + 32
+            parts.append(chip(x, cy, it, color, 12)[0])
+            x += w + gap
+        rows.append((label, color, y_label, "".join(parts)))
+        y = cy + 24 + row_gap
+    H = y - row_gap + 32
+    out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>',
+           corners(W, H)]
+    for i, (label, color, yl, parts) in enumerate(rows):
+        d = 0.2 + i * 0.15
+        if i:
+            out.append(f'<line x1="40" y1="{yl-22}" x2="{W-40}" y2="{yl-22}" stroke="{BORDER}" stroke-dasharray="2 6"/>')
+        out.append(
+            f'<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".4s" begin="{d:.2f}s" fill="freeze"/>'
+            f'<rect x="42" y="{yl-10}" width="8" height="8" fill="{color}" transform="rotate(45 46 {yl-6})"/>'
+            + text(64, yl - 1, label, 12, color, MONO, 700, "start", 'letter-spacing="2"')
+            + text(W - 40, yl - 1, f"{len(STACK[i][1]):02d}", 11, MUTED, MONO, 400, "end", 'letter-spacing="1"')
+            + parts + "</g>"
+        )
+    alt = ". ".join(f"{lab.capitalize()}: {', '.join(its)}" for lab, its, _ in STACK)
+    save("stack.svg", svg(W, H, "\n".join(out), alt))
+
+
 # ----------------------------------------------------------------- footer
 def footer():
     W, H = 1200, 150
@@ -307,5 +350,6 @@ if __name__ == "__main__":
         project(*p)
     for p in SMALL:
         project(*p, small=True)
+    stack()
     footer()
     print("ok")

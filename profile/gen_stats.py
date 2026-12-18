@@ -1,6 +1,8 @@
 """Gera os cards de atividade com dados reais da conta (inclui repositórios privados).
 
-Requer GH_TOKEN: token pessoal (classic) com escopos `repo` e `read:user`.
+Requer GH_TOKEN: token pessoal CLÁSSICO com escopos `repo`, `read:org` e `read:user`.
+Um token fine-grained não enxerga as contribuições em repositórios privados de organizações
+e os números caem muito.
 """
 import json
 import os
@@ -22,8 +24,28 @@ EXTRA_REPOS: set[str] = set()
 IGNORED_LANGS = {"Jupyter Notebook", "TeX", "Monkey C", "M4", "HTML", "CSS", "SCSS", "Dockerfile", "Shell", "Makefile",
                  "Procfile", "Batchfile", "PowerShell", "Mako"}
 
-LANG_COLORS = {"TypeScript": "#3178c6", "Python": "#3572A5", "JavaScript": "#f1e05a", "C": "#a8b9cc",
-               "C++": "#f34b7d", "COBOL": "#22d3ee", "Java": "#b07219", "SQL": "#e38c00"}
+# Cores do gráfico de linguagens: matizes do tema em tons validados para fundo escuro
+# (faixa de luminosidade, daltonismo e contraste). A ordem é fixa e a cor segue a
+# linguagem, não a posição no ranking. Da 6ª linguagem em diante tudo vira "Outras".
+LANG_PALETTE = ["#8b5cf6", "#0891b2", "#16a34a", "#ec4899", "#ea580c"]  # violeta, ciano, verde, rosa, laranja
+LANG_SLOT = {"Python": 0, "PLpgSQL": 1, "R": 2, "SQL": 3, "TSQL": 3, "JavaScript": 4}
+LANG_LABEL = {"PLpgSQL": "PL/pgSQL", "TSQL": "T-SQL", "Jupyter Notebook": "Jupyter"}
+OTHER_COLOR = "#3b4058"
+
+
+def lang_colors(names):
+    """Cor de cada linguagem: a do mapa fixo, ou o próximo tom livre da paleta."""
+    used = {LANG_SLOT[n] for n in names if n in LANG_SLOT}
+    free = [i for i in range(len(LANG_PALETTE)) if i not in used]
+    out = {}
+    for n in names:
+        if n in LANG_SLOT:
+            out[n] = LANG_PALETTE[LANG_SLOT[n]]
+        elif free:
+            out[n] = LANG_PALETTE[free.pop(0)]
+        else:
+            out[n] = OTHER_COLOR
+    return out
 
 
 # ------------------------------------------------------------------ coleta
@@ -136,12 +158,14 @@ def stats_card(d):
     return svg(W, H, "\n".join(out), "Estatísticas: " + ", ".join(f"{t[0]} {t[1].lower()}" for t in tiles))
 
 
-def langs_card(d, limit=7):
+def langs_card(d, limit=len(LANG_PALETTE)):
     W, H = 880, 150
-    langs = d["langs"][:limit]
+    top = d["langs"][:limit]
+    colors = lang_colors([l[0] for l in top])
+    langs = [[LANG_LABEL.get(n, n), colors[n], pct] for n, _, pct in top]
     rest = 100 - sum(l[2] for l in langs)
     if rest > 0.5:
-        langs = langs + [["Outras", "#3b4058", rest]]
+        langs = langs + [["Outras", OTHER_COLOR, rest]]
     out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>',
            text(24, 38, "LINGUAGENS MAIS USADAS", 11.5, VIOLET, MONO, 700, "start", 'letter-spacing="2"'),
            text(W - 24, 38, "média entre os projetos · inclui privados", 11.5, MUTED, MONO, 400, "end"),
@@ -151,8 +175,10 @@ def langs_card(d, limit=7):
     segs = []
     for i, (name, color, pct) in enumerate(langs):
         w = bw * pct / 100
+        wv = w if i == len(langs) - 1 else max(w - 2, 0)  # 2px de respiro entre os segmentos
         segs.append(f'<rect x="{x:.1f}" y="54" width="0" height="12" fill="{color}">'
-                    f'<animate attributeName="width" from="0" to="{w:.1f}" dur=".7s" begin="{0.2 + i*0.12:.2f}s" fill="freeze"/></rect>')
+                    f'<animate attributeName="width" from="0" to="{wv:.1f}" dur=".7s" begin="{0.2 + i*0.12:.2f}s" fill="freeze"/>'
+                    f'<title>{name}: {pct:.1f}%</title></rect>')
         x += w
     out.append(f'<g clip-path="url(#bar)">{"".join(segs)}</g>')
     cols = 4

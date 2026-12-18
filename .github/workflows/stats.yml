@@ -22,7 +22,7 @@ jobs:
 
       - name: Gerar cards com dados reais
         env:
-          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}   # token pessoal (repo + read:user)
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}   # token clássico (repo + read:org + read:user)
           GH_USER: ${{ github.repository_owner }}
         run: |
           if [ -z "$GH_TOKEN" ]; then
