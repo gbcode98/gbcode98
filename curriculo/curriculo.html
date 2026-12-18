@@ -12,7 +12,7 @@
   @page { size: A4; margin: 12mm 15mm; }
   :root { --ink: #1c1d26; --muted: #5b5f73; --accent: #6d28d9; --rule: #e3e1ef; }
   * { box-sizing: border-box; }
-  body { margin: 0; color: var(--ink); font: 9.4pt/1.38 "Segoe UI", Inter, Roboto, Arial, sans-serif; }
+  body { margin: 0; color: var(--ink); font: 9.2pt/1.36 "Segoe UI", Inter, Roboto, Arial, sans-serif; }
   a { color: inherit; text-decoration: none; }
   header { border-bottom: 2px solid var(--accent); padding-bottom: 9pt; margin-bottom: 11pt; }
   h1 { font-size: 21pt; line-height: 1.1; margin: 0; letter-spacing: -.3pt; }
@@ -32,10 +32,10 @@
   ul { margin: 2pt 0 0; padding-left: 13pt; }
   li { margin: 1pt 0; }
   li::marker { color: var(--accent); }
-  .skills { display: grid; grid-template-columns: 118pt 1fr; row-gap: 3pt; }
+  .skills { display: grid; grid-template-columns: 118pt 1fr; row-gap: 1.5pt; }
   .skills dt { font-weight: 600; }
   .skills dd { margin: 0; }
-  .proj { margin-bottom: 5pt; }
+  .proj { margin-bottom: 3pt; }
   .proj .name { font-weight: 600; }
   .proj .link { color: var(--muted); font-size: 8.6pt; }
   .note { color: var(--muted); }
@@ -59,8 +59,8 @@
 
 <h2>Resumo</h2>
 <p>Engenheiro de Dados Sênior com mais de 5 anos em dados de saúde pública. Na Radar Saúde, onde cresci de
-júnior a sênior, mantenho mais de 4.000 pipelines de ETL com dados de mais de 400 municípios. Experiência com
-Airflow, data warehouse, otimização de PostgreSQL, automação em Python e dashboards em Power BI e Metabase.</p>
+júnior a sênior, mantenho mais de 4.000 pipelines de ETL com dados de mais de 400 municípios e cuido da performance
+do PostgreSQL. Trabalho com Python, SQL, Airflow e Power BI, junto das áreas de produto, desenvolvimento e suporte.</p>
 
 <h2>Experiência</h2>
 
@@ -69,22 +69,30 @@ Airflow, data warehouse, otimização de PostgreSQL, automação em Python e das
   <div class="role current">
     <div class="row"><span class="title">Engenheiro de Dados Sênior</span><span class="when">2025 – atual</span></div>
     <ul>
-      <li>Desenvolvo e mantenho mais de 4.000 pipelines de ETL, orquestrados com Airflow e Cron, que processam
-        milhões de registros de saúde de mais de 400 municípios.</li>
-      <li>Otimizo consultas e bancos PostgreSQL, com redução de 80% a 90% no tempo de execução, e cuido da
-        modelagem do data warehouse.</li>
-      <li>Automatizo processos com Python.</li>
-      <li>Disponibilizo indicadores em dashboards de Power BI.</li>
+      <li>Desenvolvo e mantenho mais de 4.000 pipelines de ETL em Python e SQL, orquestrados com Airflow e Cron
+        (carga, limpeza e manutenção), que processam milhões de registros de saúde de mais de 400 municípios.</li>
+      <li>Otimizo a performance do PostgreSQL com índices, particionamento, tuning de queries e ajuste de parâmetros,
+        reduzindo de 80% a 90% o tempo de consultas.</li>
+      <li>Modelo dados em SQL e transformo dados brutos em dashboards claros e objetivos no Power BI.</li>
+      <li>Colaboro com produto, desenvolvimento e suporte para manter os dados acessíveis e consistentes.</li>
     </ul>
   </div>
   <div class="role">
     <div class="row"><span class="title">Engenheiro de Dados Pleno</span><span class="when">2023 – 2025</span></div>
     <ul>
-      <li>Desenvolvi rotinas de ETL, dashboards e automações, além de atuar no suporte.</li>
+      <li>Atuei em todo o processo de ETL, garantindo a integridade e a disponibilidade dos dados no banco.</li>
+      <li>Criei análises e dashboards interativos em Power BI, Metabase e Grafana para apoiar a tomada de decisão.</li>
+      <li>Automatizei a manutenção do banco e a atualização de datasets com Python e Rundeck.</li>
+      <li>Apoiei o desenvolvimento com queries otimizadas, o suporte com relatórios para clientes e a consultoria
+        com análises para apresentações estratégicas.</li>
     </ul>
   </div>
   <div class="role">
     <div class="row"><span class="title">Engenheiro de Dados Júnior</span><span class="when">2022 – 2023</span></div>
+    <ul>
+      <li>Extraí, tratei e montei dashboards com dados de prontuários eletrônicos e do e-SUS PEC, gerando estratégias
+        para as equipes de consultoria e produto e apoiando o suporte.</li>
+    </ul>
   </div>
 </div>
 
@@ -93,8 +101,7 @@ Airflow, data warehouse, otimização de PostgreSQL, automação em Python e das
   <div class="role">
     <span class="title">Programador</span>
     <ul>
-      <li>Manutenção da plataforma de uso exclusivo dos advogados da Defensoria.</li>
-      <li>Extração de dados da plataforma.</li>
+      <li>Mantive a plataforma de uso exclusivo dos advogados da Defensoria e gerei extrações de dados.</li>
     </ul>
   </div>
 </div>
@@ -104,20 +111,14 @@ Airflow, data warehouse, otimização de PostgreSQL, automação em Python e das
   <div class="role">
     <span class="title">Estagiário · Cientista de Dados</span>
     <ul>
-      <li>Extração, tratamento e dashboards com dados do prontuário eletrônico da Celk e do e-SUS PEC.</li>
+      <li>Extraí, tratei e montei dashboards com dados do prontuário eletrônico da Celk e do e-SUS PEC.</li>
     </ul>
   </div>
 </div>
 
 <h2>Projetos</h2>
-<div class="proj">
-  <div class="row"><span class="name">Data Lake open source</span><span class="proj link">github.com/gbcode98/datalake-dukedb</span></div>
-  <p>Arquitetura medalhão (bronze, silver e gold) no MinIO, consultas com DuckDB e dashboard em Streamlit.</p>
-</div>
-<div class="proj">
-  <div class="row"><span class="name">Dashboard Gatito Petshop</span><span class="proj link">github.com/gbcode98/Gatito-PowerBI</span></div>
-  <p>Dashboard em Power BI com faturamento por ano e por marca, controle de estoque e perfil de clientes.</p>
-</div>
+<div class="proj"><a class="name" href="https://github.com/gbcode98/datalake-dukedb">Data Lake open source</a> — camadas bronze, silver e gold no MinIO, consultas com DuckDB e dashboard em Streamlit</div>
+<div class="proj"><a class="name" href="https://github.com/gbcode98/Gatito-PowerBI">Dashboard Gatito Petshop</a> — faturamento, estoque e perfil de clientes em Power BI</div>
 
 <h2>Competências</h2>
 <dl class="skills">

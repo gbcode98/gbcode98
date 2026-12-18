@@ -222,17 +222,20 @@ def formacao():
 
 # ----------------------------------------------------------------- experiência
 EXPERIENCIA = [
-    # (período, cargo, organização, descrição, chips, cor, atual)
+    # (período, cargo, organização, linhas de descrição, chips, cor, atual)
     ("2025 — atual", "Engenheiro de Dados Sênior", "RADAR SAÚDE",
-     "Mais de 4.000 pipelines de ETL com dados de mais de 400 municípios.",
+     ["Mais de 4.000 pipelines de ETL com dados de mais de 400 municípios.",
+      "Índices, particionamento e tuning: consultas de 80% a 90% mais rápidas."],
      ["Airflow", "Cron", "PostgreSQL", "Python", "Power BI"], VIOLET, True),
     ("2023 — 2025", "Engenheiro de Dados Pleno", "RADAR SAÚDE",
-     "ETL, dashboards, automações e suporte.", [], VIOLET, False),
-    ("2022 — 2023", "Engenheiro de Dados Júnior", "RADAR SAÚDE", "", [], VIOLET, False),
+     ["ETL de ponta a ponta, dashboards e automação da manutenção do banco."],
+     ["Power BI", "Metabase", "Grafana", "Python", "Rundeck"], VIOLET, False),
+    ("2022 — 2023", "Engenheiro de Dados Júnior", "RADAR SAÚDE",
+     ["Prontuários eletrônicos e e-SUS PEC para consultoria, produto e suporte."], [], VIOLET, False),
     ("2022", "Programador", "DEFENSORIA PÚBLICA DE SC",
-     "Manutenção da plataforma dos advogados e extração de dados.", [], CYAN, False),
+     ["Manutenção da plataforma dos advogados e extração de dados."], [], CYAN, False),
     ("2020 — 2021", "Estagiário · Cientista de Dados", "SECRETARIA MUNICIPAL DE SAÚDE DE FLORIANÓPOLIS",
-     "Extração, tratamento e dashboards com dados da Celk e do e-SUS PEC.", [], GREEN, False),
+     ["Extração, tratamento e dashboards com dados da Celk e do e-SUS PEC."], [], GREEN, False),
 ]
 
 
@@ -245,8 +248,8 @@ def experiencia():
         top = y
         y_org, y_role = y, y + 24
         y = y_role
-        y_desc = y + 24 if desc else None
-        y = y_desc if desc else y
+        y_desc = y + 24 if desc else None           # 1ª linha da descrição
+        y = y_desc + 21 * (len(desc) - 1) if desc else y
         y_chips = y + 14 if stack else None
         y = y_chips + 24 if stack else y
         items.append((per, role, org, desc, stack, c, now, top, y_org, y_role, y_desc, y_chips))
@@ -276,7 +279,7 @@ def experiencia():
             g.append(f'<rect x="{bx:.0f}" y="{y_org-14}" width="62" height="20" rx="10" fill="{GREEN}" fill-opacity=".12" stroke="{GREEN}" stroke-opacity=".5"/>'
                      + text(bx + 31, y_org, "ATUAL", 10.5, GREEN, MONO, 700, "middle", 'letter-spacing="1"'))
         if desc:
-            g.append(text(cx0, y_desc, desc, 14.5, "#b9bccb"))
+            g.extend(text(cx0, y_desc + 21 * k, ln, 14.5, "#b9bccb") for k, ln in enumerate(desc))
         if stack:
             g.append(chips(cx0, y_chips, stack, c, 7, 11))
         out.append(f'<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".4s" begin="{d:.2f}s" fill="freeze"/>'

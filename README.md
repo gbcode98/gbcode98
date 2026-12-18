@@ -19,7 +19,7 @@
 ## <img src="profile/title-exp.svg" width="880" alt="02 / Experiência" />
 
 <p align="center">
-  <img src="profile/experiencia.svg" width="880" alt="Trajetória: Engenheiro de Dados Sênior na Radar Saúde (2025 a atual), com mais de 4.000 pipelines de ETL e dados de mais de 400 municípios; Pleno (2023 a 2025) e Júnior (2022 a 2023); Programador na Defensoria Pública de SC (2022); Estagiário e Cientista de Dados na Secretaria Municipal de Saúde de Florianópolis (2020 a 2021), com dados da Celk e do e-SUS PEC" />
+  <img src="profile/experiencia.svg" width="880" alt="Trajetória: Engenheiro de Dados Sênior na Radar Saúde (2025 a atual), com mais de 4.000 pipelines de ETL, dados de mais de 400 municípios e consultas de 80% a 90% mais rápidas; Pleno (2023 a 2025), com ETL, dashboards em Power BI, Metabase e Grafana e automações com Python e Rundeck; Júnior (2022 a 2023), com dados de prontuários eletrônicos e do e-SUS PEC; Programador na Defensoria Pública de SC (2022); Estagiário e Cientista de Dados na Secretaria Municipal de Saúde de Florianópolis (2020 a 2021), com dados da Celk e do e-SUS PEC" />
 </p>
 
 <p align="center">
