@@ -35,7 +35,7 @@
 ## <img src="profile/title-projects.svg" width="880" alt="04 / Projetos em destaque" />
 
 <p align="center">
-  <a href="https://github.com/gbcode98/datalake-dukedb"><img src="profile/project-datalake.svg" width="49%" alt="Data Lake DuckDB" /></a>
+  <a href="https://github.com/gbcode98/datalake-duckdb"><img src="profile/project-datalake.svg" width="49%" alt="Data Lake DuckDB" /></a>
   <a href="https://github.com/gbcode98/Gatito-PowerBI"><img src="profile/project-gatito.svg" width="49%" alt="Gatito Petshop" /></a>
   <a href="https://github.com/gbcode98/trial-abstrato"><img src="profile/project-etl-r.svg" width="49%" alt="ETL com R" /></a>
   <a href="https://github.com/gbcode98/postgraduate-dataengineering"><img src="profile/project-pos.svg" width="49%" alt="MBA em Engenharia de Dados" /></a>

@@ -151,7 +151,7 @@ def title(slug, num, cmd, tag):
 def about():
     W, H = 880, 330
     para = [
-        "Sou engenheiro de dados sênior na Radar Saúde, com mais de 5 anos em dados",
+        "Sou engenheiro de dados sênior, com mais de 5 anos em dados",
         "de saúde pública. Mantenho mais de 4.000 pipelines de ETL com dados de mais",
         "de 400 municípios e já reduzi em até 90% o tempo de consultas no PostgreSQL.",
     ]
@@ -330,9 +330,9 @@ def project(slug, kicker, name, desc, stack, color, status, badge=None, small=Fa
 
 
 PUBLIC = [
-    ("datalake", "DATA LAKE · OPEN SOURCE", "Data Lake DuckDB",
-     "Data lake do zero e sem custo de licença: camadas bronze, silver e gold no MinIO, consultas com DuckDB e um dashboard de vendas em Streamlit.",
-     ["Python", "DuckDB", "MinIO", "Streamlit"], VIOLET, "PÚBLICO", None),
+    ("datalake", "DATA LAKE · ENERGIA E CLIMA", "Data Lake DuckDB",
+     "Dados reais do ONS, IBGE e Open-Meteo em camadas bronze, silver e gold no S3, com DuckDB, orquestração no Airflow e painel em Streamlit.",
+     ["Python", "DuckDB", "Airflow", "Streamlit"], VIOLET, "PÚBLICO", None),
     ("gatito", "BI · VAREJO PET", "Gatito Petshop",
      "Dashboard em Power BI para um petshop: faturamento por ano e por marca, controle de estoque, perfil dos clientes e média de pets por cliente.",
      ["Power BI", "Excel", "Google Sheets"], CYAN, "PÚBLICO", None),
