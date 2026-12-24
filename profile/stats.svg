@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="880" height="170" role="img">
-<title>Estatísticas: 5.446 contribuições, 3.828 commits, 1.198 no último ano, 29 repositórios</title>
+<title>Estatísticas: 5.446 contribuições, 3.828 commits, 1.193 no último ano, 29 repositórios</title>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.15s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur=".5s" begin="0.15s" fill="freeze"/>
 <rect x="0.5" y=".5" width="204" height="169" rx="12" fill="#11131b" stroke="#23273a"/>
@@ -20,7 +20,7 @@
 <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur=".5s" begin="0.45s" fill="freeze"/>
 <rect x="450.5" y=".5" width="204" height="169" rx="12" fill="#11131b" stroke="#23273a"/>
 <rect x="470" y="22" width="26" height="4" rx="2" fill="#4ade80"/>
-<text x="470" y="92" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" fill="#e6e7ee" text-anchor="start" letter-spacing="-1">1.198</text>
+<text x="470" y="92" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" fill="#e6e7ee" text-anchor="start" letter-spacing="-1">1.193</text>
 <text x="470" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#4ade80" text-anchor="start" letter-spacing="2">NO ÚLTIMO ANO</text>
 <text x="470" y="145" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#7d8197" text-anchor="start" >contribuições</text>
 </g>
