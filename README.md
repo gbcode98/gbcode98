@@ -35,6 +35,8 @@
 ## <img src="profile/title-projects.svg" width="880" alt="04 / Projetos em destaque" />
 
 <p align="center">
+  <a href="https://github.com/gbcode98/previsao-atraso-voos"><img src="profile/project-voos.svg" width="49%" alt="Meu voo vai atrasar?" /></a>
+  <a href="https://github.com/gbcode98/onibus-sp-lakehouse"><img src="profile/project-onibus.svg" width="49%" alt="Ônibus de SP ao vivo" /></a>
   <a href="https://github.com/gbcode98/datalake-duckdb"><img src="profile/project-datalake.svg" width="49%" alt="Data Lake DuckDB" /></a>
   <a href="https://github.com/gbcode98/Gatito-PowerBI"><img src="profile/project-gatito.svg" width="49%" alt="Gatito Petshop" /></a>
   <a href="https://github.com/gbcode98/trial-abstrato"><img src="profile/project-etl-r.svg" width="49%" alt="ETL com R" /></a>

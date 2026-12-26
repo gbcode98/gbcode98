@@ -330,6 +330,12 @@ def project(slug, kicker, name, desc, stack, color, status, badge=None, small=Fa
 
 
 PUBLIC = [
+    ("voos", "MACHINE LEARNING · AVIAÇÃO", "Meu voo vai atrasar?",
+     "Chance de atraso de voos no Brasil, com 2,2 milhões de voos da ANAC e a previsão do tempo. Tem painel no ar, API e retreino mensal automático.",
+     ["Python", "LightGBM", "DuckDB", "FastAPI", "Docker"], CYAN, "PÚBLICO", None),
+    ("onibus", "STREAMING · TRANSPORTE PÚBLICO", "Ônibus de SP ao vivo",
+     "Lakehouse com o GPS dos ônibus de São Paulo: dados a cada 30 segundos, camadas bronze, silver e gold e painel com mapa ao vivo.",
+     ["Redpanda", "Spark", "Iceberg", "dbt", "Dagster"], GREEN, "PÚBLICO", None),
     ("datalake", "DATA LAKE · ENERGIA E CLIMA", "Data Lake DuckDB",
      "Dados reais do ONS, IBGE e Open-Meteo em camadas bronze, silver e gold no S3, com DuckDB, orquestração no Airflow e painel em Streamlit.",
      ["Python", "DuckDB", "Airflow", "Streamlit"], VIOLET, "PÚBLICO", None),
