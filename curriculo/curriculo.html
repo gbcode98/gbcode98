@@ -9,7 +9,7 @@
     --print-to-pdf="%CD%\curriculo-gabriel-carlos.pdf" "file:///%CD:\=/%/curriculo/curriculo.html"
 -->
 <style>
-  @page { size: A4; margin: 12mm 15mm; }
+  @page { size: A4; margin: 10mm 15mm; }
   :root { --ink: #1c1d26; --muted: #5b5f73; --accent: #6d28d9; --rule: #e3e1ef; }
   * { box-sizing: border-box; }
   body { margin: 0; color: var(--ink); font: 9.2pt/1.36 "Segoe UI", Inter, Roboto, Arial, sans-serif; }
@@ -20,7 +20,7 @@
   .contact { color: var(--muted); font-size: 8.8pt; }
   .contact span + span::before { content: "·"; margin: 0 6pt; color: #b3b0c8; }
   h2 { font-size: 9pt; letter-spacing: .3pt; text-transform: uppercase; color: var(--accent);
-       margin: 11pt 0 5pt; padding-bottom: 3pt; break-after: avoid; border-bottom: 1px solid var(--rule); }
+       margin: 9pt 0 4pt; padding-bottom: 2pt; break-after: avoid; border-bottom: 1px solid var(--rule); }
   p { margin: 0; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
   .org { font-weight: 700; font-size: 10.4pt; }
@@ -32,7 +32,7 @@
   ul { margin: 2pt 0 0; padding-left: 13pt; }
   li { margin: 1pt 0; }
   li::marker { color: var(--accent); }
-  .skills { display: grid; grid-template-columns: 118pt 1fr; row-gap: 1.5pt; }
+  .skills { margin: 0; display: grid; grid-template-columns: 118pt 1fr; row-gap: 1.5pt; }
   .skills dt { font-weight: 600; }
   .skills dd { margin: 0; }
   .proj { margin-bottom: 3pt; }
@@ -117,6 +117,8 @@ do PostgreSQL. Trabalho com Python, SQL, Airflow e Power BI, junto das áreas de
 </div>
 
 <h2>Projetos</h2>
+<div class="proj"><a class="name" href="https://github.com/gbcode98/previsao-atraso-voos">Meu voo vai atrasar?</a> — previsão de atraso com 2,2 milhões de voos da ANAC: LightGBM, API em FastAPI e retreino mensal</div>
+<div class="proj"><a class="name" href="https://github.com/gbcode98/onibus-sp-lakehouse">Ônibus de SP ao vivo</a> — GPS dos ônibus a cada 30 segundos num lakehouse: Kafka (Redpanda), Spark, Iceberg, dbt e Trino</div>
 <div class="proj"><a class="name" href="https://github.com/gbcode98/datalake-duckdb">Data Lake de energia e clima</a> — ONS, IBGE e Open-Meteo em camadas bronze, silver e gold, DuckDB e Airflow</div>
 <div class="proj"><a class="name" href="https://github.com/gbcode98/Gatito-PowerBI">Dashboard Gatito Petshop</a> — faturamento, estoque e perfil de clientes em Power BI</div>
 
@@ -127,6 +129,7 @@ do PostgreSQL. Trabalho com Python, SQL, Airflow e Power BI, junto das áreas de
   <dt>Engenharia de dados</dt><dd>ETL, Data Warehouse, modelagem dimensional, Data Lake, Airflow, Cron, Pandas</dd>
   <dt>BI e visualização</dt><dd>Power BI, Metabase, Grafana</dd>
   <dt>Infra e ferramentas</dt><dd>Docker, Linux, Git, GitHub Actions, Rundeck</dd>
+  <dt>Em projetos próprios</dt><dd>Spark, Kafka (Redpanda), Iceberg, dbt, Trino, Dagster, LightGBM, scikit-learn, FastAPI, Streamlit</dd>
   <dt>Dados de saúde</dt><dd>e-SUS PEC, prontuário eletrônico (Celk)</dd>
 </dl>
 
