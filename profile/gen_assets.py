@@ -362,8 +362,10 @@ STACK = [
     ("LINGUAGENS", ["Python", "SQL", "PL/pgSQL", "R"], VIOLET),
     ("BANCOS DE DADOS", ["PostgreSQL", "MySQL", "Oracle", "MongoDB", "SQLite", "DuckDB"], CYAN),
     ("ENGENHARIA DE DADOS", ["ETL", "Airflow", "Data Warehouse", "Modelagem dimensional", "Data Lake", "MinIO", "Pandas"], GREEN),
+    ("STREAMING E LAKEHOUSE", ["Spark", "Kafka (Redpanda)", "Iceberg", "dbt", "Trino", "Dagster"], GOLD),
+    ("MACHINE LEARNING", ["LightGBM", "scikit-learn", "PyTorch"], SILVER),
     ("BI E VISUALIZAÇÃO", ["Power BI", "Metabase", "Grafana", "Streamlit", "Plotly", "Excel"], PINK),
-    ("FERRAMENTAS", ["Git", "GitHub Actions", "Docker", "Linux", "Cron", "Rundeck", "Azure", "PyTorch"], ORANGE),
+    ("FERRAMENTAS", ["Git", "GitHub Actions", "Docker", "FastAPI", "Linux", "Cron", "Rundeck", "Azure"], ORANGE),
 ]
 
 
