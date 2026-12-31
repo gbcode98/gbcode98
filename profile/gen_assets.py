@@ -187,6 +187,7 @@ def about():
 # ----------------------------------------------------------------- formação e experiência
 def formacao():
     W, H = 880, 190
+    HC = 84  # faixa do curso, abaixo dos dois cards
     cards = [
         ("TI", "GRADUAÇÃO", "Gestão da TI", "Estácio · tecnólogo",
          "Tecnólogo em Gestão da Tecnologia da Informação", GOLD, "CONCLUÍDO"),
@@ -216,8 +217,16 @@ def formacao():
 {text(x+24, 124, t2, 12.5, MUTED, MONO)}
 {''.join(text(x+24, 152 + j*19, ln, 13.5, TEXT) for j, ln in enumerate(wrap(t3, 54)[:2]))}
 </g>""")
-    save("formacao.svg", svg(W, H, "\n".join(out),
-                             "Formação: tecnólogo em Gestão da TI pela Estácio (concluído) e MBA em Engenharia de Dados pela Estácio (em andamento)"))
+    y = H + 20
+    out.append(f"""<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.6s" fill="freeze"/>
+<rect x=".5" y="{y+.5}" width="{W-1}" height="{HC-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>
+<rect x="0" y="{y+12}" width="4" height="{HC-24}" rx="2" fill="{CYAN}"/>
+{text(24, y+30, "CURSO · 10 HORAS · 2026", 11, CYAN, MONO, 700, "start", 'letter-spacing="2.5"')}
+{text(24, y+58, "Introdução à 11ª Revisão da Classificação Internacional de Doenças (CID-11)", 16, TEXT, SANS, 700)}
+{text(W-24, y+30, "PROFEPI · Ministério da Saúde", 12.5, MUTED, MONO, 400, "end")}
+</g>""")
+    save("formacao.svg", svg(W, y + HC, "\n".join(out),
+                             "Formação: tecnólogo em Gestão da TI pela Estácio (concluído), MBA em Engenharia de Dados pela Estácio (em andamento) e curso de Introdução à CID-11 pelo PROFEPI, do Ministério da Saúde (10 horas, 2026)"))
 
 
 # ----------------------------------------------------------------- experiência

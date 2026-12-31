@@ -29,7 +29,7 @@
 ## <img src="profile/title-edu.svg" width="880" alt="03 / Formação" />
 
 <p align="center">
-  <img src="profile/formacao.svg" width="880" alt="Tecnólogo em Gestão da TI pela Estácio (concluído) e MBA em Engenharia de Dados pela Estácio (em andamento)" />
+  <img src="profile/formacao.svg" width="880" alt="Tecnólogo em Gestão da TI pela Estácio (concluído), MBA em Engenharia de Dados pela Estácio (em andamento) e curso de Introdução à 11ª Revisão da Classificação Internacional de Doenças (CID-11) pelo PROFEPI, do Ministério da Saúde (10 horas, 2026)" />
 </p>
 
 ## <img src="profile/title-projects.svg" width="880" alt="04 / Projetos em destaque" />
