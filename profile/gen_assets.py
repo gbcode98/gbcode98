@@ -366,6 +366,7 @@ STACK = [
     ("MACHINE LEARNING", ["LightGBM", "scikit-learn", "PyTorch"], SILVER),
     ("BI E VISUALIZAÇÃO", ["Power BI", "Metabase", "Grafana", "Streamlit", "Plotly", "Excel"], PINK),
     ("FERRAMENTAS", ["Git", "GitHub Actions", "Docker", "FastAPI", "Linux", "Cron", "Rundeck", "Azure"], ORANGE),
+    ("DADOS DE SAÚDE", ["CID-11", "e-SUS PEC", "Prontuário eletrônico (Celk)"], VIOLET),
 ]
 
 

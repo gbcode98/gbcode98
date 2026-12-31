@@ -48,7 +48,7 @@
 ## <img src="profile/title-stack.svg" width="880" alt="05 / Tecnologias" />
 
 <p align="center">
-  <img src="profile/stack.svg" width="880" alt="Linguagens: Python, SQL, PL/pgSQL e R. Bancos de dados: PostgreSQL, MySQL, Oracle, MongoDB, SQLite e DuckDB. Engenharia de dados: ETL, Airflow, Data Warehouse, modelagem dimensional, Data Lake, MinIO e Pandas. Streaming e lakehouse: Spark, Kafka (Redpanda), Iceberg, dbt, Trino e Dagster. Machine learning: LightGBM, scikit-learn e PyTorch. BI e visualização: Power BI, Metabase, Grafana, Streamlit, Plotly e Excel. Ferramentas: Git, GitHub Actions, Docker, FastAPI, Linux, Cron, Rundeck e Azure." />
+  <img src="profile/stack.svg" width="880" alt="Linguagens: Python, SQL, PL/pgSQL e R. Bancos de dados: PostgreSQL, MySQL, Oracle, MongoDB, SQLite e DuckDB. Engenharia de dados: ETL, Airflow, Data Warehouse, modelagem dimensional, Data Lake, MinIO e Pandas. Streaming e lakehouse: Spark, Kafka (Redpanda), Iceberg, dbt, Trino e Dagster. Machine learning: LightGBM, scikit-learn e PyTorch. BI e visualização: Power BI, Metabase, Grafana, Streamlit, Plotly e Excel. Ferramentas: Git, GitHub Actions, Docker, FastAPI, Linux, Cron, Rundeck e Azure. Dados de saúde: CID-11, e-SUS PEC e prontuário eletrônico (Celk)." />
 </p>
 
 ## <img src="profile/title-stats.svg" width="880" alt="06 / Atividade" />
